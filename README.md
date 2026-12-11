@@ -65,3 +65,7 @@ To allow your entire group to set higher priorities, append (replacing ``<groupn
 ## Configuration files
 
 See the setup in the `ethercat_device_configurator`: [link](https://github.com/leggedrobotics/ethercat_device_configurator/tree/master/ethercat_device_configurator/example_config)
+
+---
+
+EtherCAT® is a registered trademark and patented technology, licensed by Beckhoff Automation GmbH, Germany.
